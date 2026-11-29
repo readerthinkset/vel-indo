@@ -26991,7 +26991,28 @@
       "transliteration": "Ki-ta ngo-brol te-rus, wa-lau ma-lam.",
       "category": "Relationships",
       "generated_at": "2026-11-29T17:14:37.957772"
+    },
+    {
+      "english": "How much is this item?",
+      "indonesian": "Ini harganya berapa?",
+      "transliteration": "Ini harganya berapa?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-29T22:56:40.141491"
+    },
+    {
+      "english": "I’d like to pay with card.",
+      "indonesian": "Saya mau bayar pakai kartu.",
+      "transliteration": "Saya mau bayar pakai kartu.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-29T22:56:40.141506"
+    },
+    {
+      "english": "Do you have change for this?",
+      "indonesian": "Bisa tukar uang, ya?",
+      "transliteration": "Bisa tukar uang, ya?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-29T22:56:40.141509"
     }
   ],
-  "last_updated": "2026-11-29T17:14:37.957775"
+  "last_updated": "2026-11-29T22:56:40.141511"
 }
