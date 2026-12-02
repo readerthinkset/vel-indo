@@ -27096,7 +27096,28 @@
       "transliteration": "Lampu lalu lintasnya hijau terang",
       "category": "Colors",
       "generated_at": "2026-12-01T16:44:18.851160"
+    },
+    {
+      "english": "Do you have halal options?",
+      "indonesian": "Apa ada menu halal?",
+      "transliteration": "Apa ada menu halal?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-02T06:13:58.013574"
+    },
+    {
+      "english": "I want something not too salty.",
+      "indonesian": "Saya mau yang tidak terlalu asin.",
+      "transliteration": "Saya mau yang tidak terlalu asin.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-02T06:13:58.013585"
+    },
+    {
+      "english": "Can we get extra rice, please?",
+      "indonesian": "Bisa tambah nasi, ya?",
+      "transliteration": "Bisa tambah nasi, ya?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-02T06:13:58.013587"
     }
   ],
-  "last_updated": "2026-12-01T16:44:18.851162"
+  "last_updated": "2026-12-02T06:13:58.013589"
 }
