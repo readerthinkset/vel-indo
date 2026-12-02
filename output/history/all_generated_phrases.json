@@ -27138,7 +27138,28 @@
       "transliteration": "Pakai kalimat simpel dulu, nanti tambah.",
       "category": "Wisdom",
       "generated_at": "2026-12-02T14:31:41.213877"
+    },
+    {
+      "english": "Good morning, how are you today?",
+      "indonesian": "Selamat pagi, kamu gimana hari ini?",
+      "transliteration": "Sela-mat pa-gi, kamu gi-mana ha-rii-ni?",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T22:09:29.975222"
+    },
+    {
+      "english": "Please help me, I’m a bit lost.",
+      "indonesian": "Tolong bantu, aku agak bingung.",
+      "transliteration": "To-long ban-tu, aku a-gak bin-gung",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T22:09:29.975234"
+    },
+    {
+      "english": "Where is the nearest ATM, please?",
+      "indonesian": "ATM terdekat ada di mana?",
+      "transliteration": "A-tém ter-de-kat a-da di ma-na?",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T22:09:29.975236"
     }
   ],
-  "last_updated": "2026-12-02T14:31:41.213879"
+  "last_updated": "2026-12-02T22:09:29.975239"
 }
