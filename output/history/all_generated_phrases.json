@@ -27180,7 +27180,28 @@
       "transliteration": "Selamat pagi, semoga harimu menyenangkan.",
       "category": "Kindness",
       "generated_at": "2026-12-03T10:46:13.382745"
+    },
+    {
+      "english": "It's early morning, let's get moving.",
+      "indonesian": "Pagi masih pagi, yuk kita mulai.",
+      "transliteration": "Pagi masih pagi, yuk kita mulai",
+      "category": "Time",
+      "generated_at": "2026-12-03T18:33:04.839131"
+    },
+    {
+      "english": "The sun is up, it's already late.",
+      "indonesian": "Matahari sudah tinggi, kok masih belum.",
+      "transliteration": "Matahari sudah tinggi, kok masih belum",
+      "category": "Time",
+      "generated_at": "2026-12-03T18:33:04.839145"
+    },
+    {
+      "english": "I have a meeting at nine sharp.",
+      "indonesian": "Aku ada rapat jam sembilan tepat.",
+      "transliteration": "Aku ada rapat jam sembilan tepat",
+      "category": "Time",
+      "generated_at": "2026-12-03T18:33:04.839146"
     }
   ],
-  "last_updated": "2026-12-03T10:46:13.382747"
+  "last_updated": "2026-12-03T18:33:04.839147"
 }
