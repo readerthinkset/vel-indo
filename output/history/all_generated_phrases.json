@@ -27159,7 +27159,28 @@
       "transliteration": "A-tém ter-de-kat a-da di ma-na?",
       "category": "Purpose",
       "generated_at": "2026-12-02T22:09:29.975236"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "indonesian": "Halo, senang bertemu dengan Anda.",
+      "transliteration": "Halo, senang bertemu dengan Anda.",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T10:46:13.382726"
+    },
+    {
+      "english": "Thank you very much.",
+      "indonesian": "Terima kasih banyak.",
+      "transliteration": "Terima kasih banyak.",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T10:46:13.382744"
+    },
+    {
+      "english": "Good morning, have a great day.",
+      "indonesian": "Selamat pagi, semoga harimu menyenangkan.",
+      "transliteration": "Selamat pagi, semoga harimu menyenangkan.",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T10:46:13.382745"
     }
   ],
-  "last_updated": "2026-12-02T22:09:29.975239"
+  "last_updated": "2026-12-03T10:46:13.382747"
 }
