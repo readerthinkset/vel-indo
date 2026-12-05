@@ -27285,7 +27285,28 @@
       "transliteration": "Jawab-a-nya mu-cul, ka-lau kamu siap.",
       "category": "Patience",
       "generated_at": "2026-12-05T08:31:43.565481"
+    },
+    {
+      "english": "Excuse me, where is the ATM?",
+      "indonesian": "Permisi, ATM-nya di mana ya?",
+      "transliteration": "Permisi, atmenya di mana ya?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-05T17:33:34.145153"
+    },
+    {
+      "english": "Do you take card payments here?",
+      "indonesian": "Di sini bisa bayar pakai kartu, ya?",
+      "transliteration": "Di sini bisa bayar pakai kartu, ya?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-05T17:33:34.145167"
+    },
+    {
+      "english": "I’m not sure, can you explain?",
+      "indonesian": "Aku belum yakin, bisa jelasin?",
+      "transliteration": "Aku belum yakin, bisa jelasin?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-05T17:33:34.145169"
     }
   ],
-  "last_updated": "2026-12-05T08:31:43.565483"
+  "last_updated": "2026-12-05T17:33:34.145171"
 }
