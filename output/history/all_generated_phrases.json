@@ -27411,7 +27411,28 @@
       "transliteration": "Tiga kali ya, jangan buru-buru.",
       "category": "Numbers",
       "generated_at": "2026-12-07T09:05:09.681598"
+    },
+    {
+      "english": "I feel calm, for once, okay.",
+      "indonesian": "Aku tenang, untuk sekali ini.",
+      "transliteration": "Aku te-nang, un-tuk se-ka-li ini",
+      "category": "Feelings",
+      "generated_at": "2026-12-07T22:39:39.343755"
+    },
+    {
+      "english": "Something feels off, I can tell.",
+      "indonesian": "Ada yang nggak beres, aku tahu.",
+      "transliteration": "A-da yang nggak be-res, aku ta-hu",
+      "category": "Feelings",
+      "generated_at": "2026-12-07T22:39:39.343768"
+    },
+    {
+      "english": "I’m feeling hopeful, it might work.",
+      "indonesian": "Aku ngerasa ada harapan, semoga berhasil.",
+      "transliteration": "Aku nge-ra-sa a-da ha-ra-pan, se-mo-ga ber-ha-sil",
+      "category": "Feelings",
+      "generated_at": "2026-12-07T22:39:39.343769"
     }
   ],
-  "last_updated": "2026-12-07T09:05:09.681599"
+  "last_updated": "2026-12-07T22:39:39.343771"
 }
