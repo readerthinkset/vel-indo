@@ -27432,7 +27432,28 @@
       "transliteration": "Aku nge-ra-sa a-da ha-ra-pan, se-mo-ga ber-ha-sil",
       "category": "Feelings",
       "generated_at": "2026-12-07T22:39:39.343769"
+    },
+    {
+      "english": "Do you have a map app recommendation?",
+      "indonesian": "Kamu punya rekomendasi aplikasi peta?",
+      "transliteration": "Ku ya pu nya re ko men da si ap li ka pe ta?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T05:30:36.007493"
+    },
+    {
+      "english": "I’m looking for a good warung nearby.",
+      "indonesian": "Saya cari warung yang enak, dekat sini.",
+      "transliteration": "Sa ya ca ri wa rung yang e nak, de kat si ni.",
+      "category": "Travel",
+      "generated_at": "2026-12-08T05:30:36.007505"
+    },
+    {
+      "english": "Is it safe to walk here at night?",
+      "indonesian": "Aman nggak jalan kaki di sini malam?",
+      "transliteration": "A man nggak ja lan ka ki di si ni ma lam?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T05:30:36.007507"
     }
   ],
-  "last_updated": "2026-12-07T22:39:39.343771"
+  "last_updated": "2026-12-08T05:30:36.007510"
 }
