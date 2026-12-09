@@ -27516,7 +27516,28 @@
       "transliteration": "Jalanannya rame, yuk jalan bareng.",
       "category": "Holidays",
       "generated_at": "2026-12-09T02:13:46.207608"
+    },
+    {
+      "english": "I can’t breathe, please help me.",
+      "indonesian": "Saya sesak napas, tolong saya.",
+      "transliteration": "Sa-ya se-sak na-pas, tolong sa-ya.",
+      "category": "Emergency",
+      "generated_at": "2026-12-09T12:05:48.558299"
+    },
+    {
+      "english": "Call an ambulance, I’m bleeding a lot.",
+      "indonesian": "Tolong panggil ambulans, saya banyak darah.",
+      "transliteration": "To-long pang-gil am-bu-lans, sa-ya ba-nyak da-rah.",
+      "category": "Emergency",
+      "generated_at": "2026-12-09T12:05:48.558317"
+    },
+    {
+      "english": "My leg is hurt badly, help!",
+      "indonesian": "Kaki saya sakit parah, tolong!",
+      "transliteration": "Ka-ki sa-ya sa-kit pa-rah, to-long!",
+      "category": "Emergency",
+      "generated_at": "2026-12-09T12:05:48.558319"
     }
   ],
-  "last_updated": "2026-12-09T02:13:46.207610"
+  "last_updated": "2026-12-09T12:05:48.558321"
 }
