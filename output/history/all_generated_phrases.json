@@ -27537,7 +27537,28 @@
       "transliteration": "Ka-ki sa-ya sa-kit pa-rah, to-long!",
       "category": "Emergency",
       "generated_at": "2026-12-09T12:05:48.558319"
+    },
+    {
+      "english": "Thanks a lot, I really appreciate it.",
+      "indonesian": "Makasih banyak, aku benar-benar menghargainya.",
+      "transliteration": "Makaseh banyaaak, aku benar-benar menghargainya.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T23:45:27.041286"
+    },
+    {
+      "english": "I’m grateful for your time today.",
+      "indonesian": "Aku berterima kasih atas waktumu hari ini.",
+      "transliteration": "Aku berterima kasih atas waktumu hari ini.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T23:45:27.041302"
+    },
+    {
+      "english": "You made my day so much easier.",
+      "indonesian": "Kamu bikin hariku jauh lebih ringan.",
+      "transliteration": "Kamu bikin hariku jauh lebih ringan.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T23:45:27.041306"
     }
   ],
-  "last_updated": "2026-12-09T12:05:48.558321"
+  "last_updated": "2026-12-09T23:45:27.041309"
 }
