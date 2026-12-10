@@ -27579,7 +27579,28 @@
       "transliteration": "Hadapi aja, pelan-pelan terus.",
       "category": "Courage",
       "generated_at": "2026-12-10T06:29:44.928933"
+    },
+    {
+      "english": "You’ll get it, step by step.",
+      "indonesian": "Kamu pasti bisa, pelan-pelan.",
+      "transliteration": "Ku-mu pas-ti bi-sa, pe-lan-pe-lan",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T14:54:03.405214"
+    },
+    {
+      "english": "Even if it’s wrong, keep moving.",
+      "indonesian": "Kalau salah juga, jalan terus.",
+      "transliteration": "Ka-lau sa-lah ju-ga, ja-lan te-rus",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T14:54:03.405230"
+    },
+    {
+      "english": "Retry, don’t wait for perfect.",
+      "indonesian": "Coba lagi, jangan nunggu sempurna.",
+      "transliteration": "Cho-ba la-gi, ja-ngan nun-gu sem-pur-na",
+      "category": "Perseverance",
+      "generated_at": "2026-12-10T14:54:03.405231"
     }
   ],
-  "last_updated": "2026-12-10T06:29:44.928935"
+  "last_updated": "2026-12-10T14:54:03.405232"
 }
