@@ -27642,7 +27642,28 @@
       "transliteration": "Sepatu kets ini nyaman banget",
       "category": "Clothes",
       "generated_at": "2026-12-11T08:16:53.151114"
+    },
+    {
+      "english": "A small sparrow hops, then sings",
+      "indonesian": "Seekor burung pipit kecil lompat, lalu berkicau",
+      "transliteration": "Seekor burung pipit kechil lompat, lalu berkicau",
+      "category": "Animals",
+      "generated_at": "2026-12-11T15:54:17.771872"
+    },
+    {
+      "english": "The rabbit dashes away, quickly",
+      "indonesian": "Si kelinci berlari cepat, menjauh",
+      "transliteration": "Si kelinci berlari chepat, menjauh",
+      "category": "Animals",
+      "generated_at": "2026-12-11T15:54:17.771885"
+    },
+    {
+      "english": "A deer steps softly into the grass",
+      "indonesian": "Rusa kecil melangkah pelan ke rumput",
+      "transliteration": "Rusa kechil melangkah pelan ke rumput",
+      "category": "Animals",
+      "generated_at": "2026-12-11T15:54:17.771887"
     }
   ],
-  "last_updated": "2026-12-11T08:16:53.151116"
+  "last_updated": "2026-12-11T15:54:17.771889"
 }
