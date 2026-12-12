@@ -27684,7 +27684,28 @@
       "transliteration": "Selamat pagi! Yuk latihan sapa yang simple.",
       "category": "Greetings",
       "generated_at": "2026-12-12T01:57:46.275042"
+    },
+    {
+      "english": "How much for this T-shirt?",
+      "indonesian": "Ini kaosnya berapa ya?",
+      "transliteration": "Ini kaosnya berapa ya?",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T08:30:21.990243"
+    },
+    {
+      "english": "Do you have this in black?",
+      "indonesian": "Bisa pilih yang warna hitam?",
+      "transliteration": "Bisa pilih yang warna hitam?",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T08:30:21.990257"
+    },
+    {
+      "english": "Is there a bigger size available?",
+      "indonesian": "Ada ukuran yang lebih besar?",
+      "transliteration": "Ada ukuran yang lebih besar?",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T08:30:21.990259"
     }
   ],
-  "last_updated": "2026-12-12T01:57:46.275043"
+  "last_updated": "2026-12-12T08:30:21.990260"
 }
