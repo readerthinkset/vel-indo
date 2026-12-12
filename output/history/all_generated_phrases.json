@@ -27705,7 +27705,28 @@
       "transliteration": "Ada ukuran yang lebih besar?",
       "category": "Shopping",
       "generated_at": "2026-12-12T08:30:21.990259"
+    },
+    {
+      "english": "Spicy sambal, bikin nagih banget.",
+      "indonesian": "Sambal pedasnya, bikin nagih banget.",
+      "transliteration": "Sam-bal pe-das-nya, bi-kin na-gih ba-nget",
+      "category": "Food",
+      "generated_at": "2026-12-12T15:09:24.989490"
+    },
+    {
+      "english": "Kuahnya gurih, enak banget buat makan cepat.",
+      "indonesian": "Kuahnya gurih, enak buat makan cepat.",
+      "transliteration": "K u-ah-nya gu-rih, en-ak buat ma-kan ce-pat",
+      "category": "Food",
+      "generated_at": "2026-12-12T15:09:24.989505"
+    },
+    {
+      "english": "Tempe gorengnya renyah, pas gigitannya.",
+      "indonesian": "Tempe gorengnya renyah, pas buat digigit.",
+      "transliteration": "Te-mpe go-reng-nya re-nyah, pas buat di-gi-bit",
+      "category": "Food",
+      "generated_at": "2026-12-12T15:09:24.989507"
     }
   ],
-  "last_updated": "2026-12-12T08:30:21.990260"
+  "last_updated": "2026-12-12T15:09:24.989510"
 }
