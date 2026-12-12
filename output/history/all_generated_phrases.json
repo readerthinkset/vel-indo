@@ -27663,7 +27663,28 @@
       "transliteration": "Rusa kechil melangkah pelan ke rumput",
       "category": "Animals",
       "generated_at": "2026-12-11T15:54:17.771887"
+    },
+    {
+      "english": "Hi! Ready to say hello in Indonesian?",
+      "indonesian": "Halo! Siap bilang halo dalam bahasa Indonesia?",
+      "transliteration": "Halo! Siap bilang halo dalam bahasa Indonesia?",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:57:46.275022"
+    },
+    {
+      "english": "Hello there, how do you say hello?",
+      "indonesian": "Halo, kamu bilang halo yang benar gimana?",
+      "transliteration": "Halo, kamu bilang halo yang benar gimana?",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:57:46.275040"
+    },
+    {
+      "english": "Good morning! Let’s practice a simple greeting.",
+      "indonesian": "Selamat pagi! Yuk latihan sapa yang simple.",
+      "transliteration": "Selamat pagi! Yuk latihan sapa yang simple.",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:57:46.275042"
     }
   ],
-  "last_updated": "2026-12-11T15:54:17.771889"
+  "last_updated": "2026-12-12T01:57:46.275043"
 }
