@@ -27747,7 +27747,28 @@
       "transliteration": "Kita ketemu sepuluh menit lagi.",
       "category": "Time",
       "generated_at": "2026-12-13T00:40:25.725354"
+    },
+    {
+      "english": "Repeat that sentence, even if it's messy.",
+      "indonesian": "Ulang kalimat itu, meski masih berantakan.",
+      "transliteration": "Ulang kalimat itu, meski masih berantakan",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:40:52.298048"
+    },
+    {
+      "english": "Slow down, so you can be clear.",
+      "indonesian": "Pelankan dulu, biar ngomongnya jelas.",
+      "transliteration": "Pelankan dulu, biar ngomongnya jelas",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:40:52.298063"
+    },
+    {
+      "english": "Say it again, with a softer tone.",
+      "indonesian": "Coba lagi, suaranya dibuat lebih lembut.",
+      "transliteration": "Coba lagi, suaranya dibuat lebih lembut",
+      "category": "Growth",
+      "generated_at": "2026-12-13T06:40:52.298065"
     }
   ],
-  "last_updated": "2026-12-13T00:40:25.725356"
+  "last_updated": "2026-12-13T06:40:52.298067"
 }
