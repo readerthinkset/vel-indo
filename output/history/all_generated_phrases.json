@@ -27726,7 +27726,28 @@
       "transliteration": "Te-mpe go-reng-nya re-nyah, pas buat di-gi-bit",
       "category": "Food",
       "generated_at": "2026-12-12T15:09:24.989507"
+    },
+    {
+      "english": "Check the time, please.",
+      "indonesian": "Tolong cek jamnya dulu.",
+      "transliteration": "Tolong cek jam-nya dulu.",
+      "category": "Time",
+      "generated_at": "2026-12-13T00:40:25.725338"
+    },
+    {
+      "english": "I’m running late, sorry.",
+      "indonesian": "Maaf, aku telat.",
+      "transliteration": "Maaf, aku telat.",
+      "category": "Time",
+      "generated_at": "2026-12-13T00:40:25.725353"
+    },
+    {
+      "english": "Let’s meet in ten minutes.",
+      "indonesian": "Kita ketemu sepuluh menit lagi.",
+      "transliteration": "Kita ketemu sepuluh menit lagi.",
+      "category": "Time",
+      "generated_at": "2026-12-13T00:40:25.725354"
     }
   ],
-  "last_updated": "2026-12-12T15:09:24.989510"
+  "last_updated": "2026-12-13T00:40:25.725356"
 }
