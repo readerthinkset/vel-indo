@@ -27957,7 +27957,28 @@
       "transliteration": "Ta-rik na-pas, bu-ang pe-lan, ra-sa-nya le-ga",
       "category": "Health",
       "generated_at": "2026-12-16T07:49:29.640771"
+    },
+    {
+      "english": "I’m just browsing, thanks.",
+      "indonesian": "Aku cuma lihat-lihat, ya.",
+      "transliteration": "Aku cuma lihat-lihat, ya.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T11:58:18.040264"
+    },
+    {
+      "english": "Sorry, I’m late, traffic.",
+      "indonesian": "Maaf ya, aku telat, macet.",
+      "transliteration": "Maaf ya, aku telat, macet.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T11:58:18.040276"
+    },
+    {
+      "english": "Where can I find this?",
+      "indonesian": "Ini bisa beli di mana ya?",
+      "transliteration": "Ini bisa beli di mana ya?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T11:58:18.040278"
     }
   ],
-  "last_updated": "2026-12-16T07:49:29.640773"
+  "last_updated": "2026-12-16T11:58:18.040280"
 }
