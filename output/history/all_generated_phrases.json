@@ -27978,7 +27978,28 @@
       "transliteration": "Ini bisa beli di mana ya?",
       "category": "Common Expressions",
       "generated_at": "2026-12-16T11:58:18.040278"
+    },
+    {
+      "english": "Excuse me, where is the restroom?",
+      "indonesian": "Permisi, kamar mandinya di mana?",
+      "transliteration": "Permisi, kamar mandinya di mana?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T19:12:19.776429"
+    },
+    {
+      "english": "Do you have gluten-free options?",
+      "indonesian": "Ada pilihan tanpa gluten?",
+      "transliteration": "Ada pilihan tanpa gluten?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T19:12:19.776441"
+    },
+    {
+      "english": "What comes with this dish?",
+      "indonesian": "Biasanya makan ini dapat apa ya?",
+      "transliteration": "Biasanya makan ini dapat apa ya?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T19:12:19.776443"
     }
   ],
-  "last_updated": "2026-12-16T11:58:18.040280"
+  "last_updated": "2026-12-16T19:12:19.776445"
 }
