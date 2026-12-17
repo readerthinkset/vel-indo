@@ -28062,7 +28062,28 @@
       "transliteration": "Lega banget, setelah semuanya beres.",
       "category": "Happiness",
       "generated_at": "2026-12-17T15:27:37.673727"
+    },
+    {
+      "english": "Come try this famous Indonesian snack.",
+      "indonesian": "Coba makan jajanan khas Indonesia ini.",
+      "transliteration": "Co-ba ma-kan jaj-an-an khas In-do-ne-siai-ni",
+      "category": "Culture",
+      "generated_at": "2026-12-17T20:51:49.163831"
+    },
+    {
+      "english": "We eat together, then chat for hours.",
+      "indonesian": "Kita makan bareng, terus ngobrol lama.",
+      "transliteration": "Ki-ta ma-kan ba-reng, te-rus no-brol la-ma",
+      "category": "Culture",
+      "generated_at": "2026-12-17T20:51:49.163843"
+    },
+    {
+      "english": "After work, I usually go jalan.",
+      "indonesian": "Abis kerja, biasanya aku jalan-jalan.",
+      "transliteration": "A-bis ker-ja, bi-as-an-ya a-ku ja-lan-ja-lan",
+      "category": "Culture",
+      "generated_at": "2026-12-17T20:51:49.163844"
     }
   ],
-  "last_updated": "2026-12-17T15:27:37.673729"
+  "last_updated": "2026-12-17T20:51:49.163846"
 }
