@@ -28104,7 +28104,28 @@
       "transliteration": "Tenang, kamu pasti bisa.",
       "category": "Wisdom",
       "generated_at": "2026-12-18T05:59:29.040579"
+    },
+    {
+      "english": "Help! I fell down, I’m hurt.",
+      "indonesian": "Tolong! Saya jatuh, saya terluka.",
+      "transliteration": "Tolong! Sa-ya ja-tuh, sa-ya ter-lu-ka.",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T15:26:05.138331"
+    },
+    {
+      "english": "Please help me, I’m dizzy right now.",
+      "indonesian": "Tolong, saya pusing banget sekarang.",
+      "transliteration": "To-long, sa-ya pu-sing ba-nyak se-ka-rang.",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T15:26:05.138348"
+    },
+    {
+      "english": "My head hurts badly, I need help.",
+      "indonesian": "Sakit kepala saya parah, tolong bantu.",
+      "transliteration": "Sa-kit ke-pa-la sa-ya pa-rah, to-long ban-tu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T15:26:05.138349"
     }
   ],
-  "last_updated": "2026-12-18T05:59:29.040581"
+  "last_updated": "2026-12-18T15:26:05.138351"
 }
