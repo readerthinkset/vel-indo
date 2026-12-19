@@ -28167,7 +28167,28 @@
       "transliteration": "Tun ggu se-ben-tar, u-pload-nya se-ben-tar la-gi se-les-ai.",
       "category": "Technology",
       "generated_at": "2026-12-19T05:47:33.837878"
+    },
+    {
+      "english": "Keep going, you’re getting closer.",
+      "indonesian": "Terus aja, kamu makin dekat.",
+      "transliteration": "Te-rus a-ja, ka-mu ma-kin de-kat",
+      "category": "Success",
+      "generated_at": "2026-12-19T14:46:25.304178"
+    },
+    {
+      "english": "It’s okay to forget sometimes.",
+      "indonesian": "Gapapa, kadang lupa juga.",
+      "transliteration": "Ga-pa-pa, ka-dang lu-pa ju-ga",
+      "category": "Success",
+      "generated_at": "2026-12-19T14:46:25.304192"
+    },
+    {
+      "english": "Ask, then try again right away.",
+      "indonesian": "Tanya dulu, terus coba lagi.",
+      "transliteration": "Ta-nya du-lu, te-rus co-ba la-gi",
+      "category": "Success",
+      "generated_at": "2026-12-19T14:46:25.304193"
     }
   ],
-  "last_updated": "2026-12-19T05:47:33.837880"
+  "last_updated": "2026-12-19T14:46:25.304194"
 }
