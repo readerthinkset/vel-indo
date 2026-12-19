@@ -28146,7 +28146,28 @@
       "transliteration": "Kalau panik, kamu bikin gue tenang.",
       "category": "Friendship",
       "generated_at": "2026-12-18T20:52:40.238989"
+    },
+    {
+      "english": "Let’s reset your password safely, step by step.",
+      "indonesian": "Kita reset sandi dengan aman, pelan-pelan.",
+      "transliteration": "Ki-ta re-set san-di de-ngan a-man, pe-lan-pe-lan.",
+      "category": "Technology",
+      "generated_at": "2026-12-19T05:47:33.837860"
+    },
+    {
+      "english": "Turn on Bluetooth, then connect the device.",
+      "indonesian": "Nyalakan Bluetooth, lalu hubungkan perangkatnya.",
+      "transliteration": "Nya-la-kan Bluetoo-th, lalu hu-bung-kan per-ang-kat-nya.",
+      "category": "Technology",
+      "generated_at": "2026-12-19T05:47:33.837877"
+    },
+    {
+      "english": "Wait a moment, the upload will finish.",
+      "indonesian": "Tunggu sebentar, upload-nya sebentar lagi selesai.",
+      "transliteration": "Tun ggu se-ben-tar, u-pload-nya se-ben-tar la-gi se-les-ai.",
+      "category": "Technology",
+      "generated_at": "2026-12-19T05:47:33.837878"
     }
   ],
-  "last_updated": "2026-12-18T20:52:40.238991"
+  "last_updated": "2026-12-19T05:47:33.837880"
 }
