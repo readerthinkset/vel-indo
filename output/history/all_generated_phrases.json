@@ -28188,7 +28188,28 @@
       "transliteration": "Ta-nya du-lu, te-rus co-ba la-gi",
       "category": "Success",
       "generated_at": "2026-12-19T14:46:25.304193"
+    },
+    {
+      "english": "Can you look at this first, please?",
+      "indonesian": "Bisa cek dulu ini, ya?",
+      "transliteration": "Bisa cek dulu ini, ya?",
+      "category": "Work",
+      "generated_at": "2026-12-19T19:59:38.655654"
+    },
+    {
+      "english": "Please share your notes after the call.",
+      "indonesian": "Tolong kirim catatanmu setelah rapat.",
+      "transliteration": "Tolong kirim catatanmu setelah rapat.",
+      "category": "Work",
+      "generated_at": "2026-12-19T19:59:38.655671"
+    },
+    {
+      "english": "I already updated the document for you.",
+      "indonesian": "Saya sudah update dokumennya untukmu.",
+      "transliteration": "Saya sudah update dokumennya untukmu.",
+      "category": "Work",
+      "generated_at": "2026-12-19T19:59:38.655673"
     }
   ],
-  "last_updated": "2026-12-19T14:46:25.304194"
+  "last_updated": "2026-12-19T19:59:38.655675"
 }
