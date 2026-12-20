@@ -28251,7 +28251,28 @@
       "transliteration": "Ti-ga, a-yo mu-lai se-ka-rang.",
       "category": "Numbers",
       "generated_at": "2026-12-20T14:55:27.731437"
+    },
+    {
+      "english": "Where is the bathroom, please?",
+      "indonesian": "Di mana kamar mandinya, ya?",
+      "transliteration": "Di ma-na ka-mar man-di-nya ya",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T20:22:35.267353"
+    },
+    {
+      "english": "Can you write it down for me?",
+      "indonesian": "Bisa tulisin untuk aku?",
+      "transliteration": "Bi-sa tu-li-sin un-tuk a-ku",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T20:22:35.267365"
+    },
+    {
+      "english": "Could you speak a bit slower?",
+      "indonesian": "Tolong pelan-pelan ya.",
+      "transliteration": "To-long pe-lan-pe-lan ya",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T20:22:35.267367"
     }
   ],
-  "last_updated": "2026-12-20T14:55:27.731438"
+  "last_updated": "2026-12-20T20:22:35.267368"
 }
