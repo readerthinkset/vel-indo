@@ -28209,7 +28209,28 @@
       "transliteration": "Saya sudah update dokumennya untukmu.",
       "category": "Work",
       "generated_at": "2026-12-19T19:59:38.655673"
+    },
+    {
+      "english": "You’re improving, keep going.",
+      "indonesian": "Kamu makin pinter, lanjut ya.",
+      "transliteration": "Kuh-moo ma-kin pin-ter, lan-jut ya",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T05:44:53.917355"
+    },
+    {
+      "english": "Take a breath, then talk.",
+      "indonesian": "Tarik napas dulu, baru ngomong.",
+      "transliteration": "Ta-rik na-pas du-lu, ba-ru ngom-ong",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T05:44:53.917371"
+    },
+    {
+      "english": "Focus on one clear sentence.",
+      "indonesian": "Fokus satu kalimat yang jelas dulu.",
+      "transliteration": "Fo-kus sa-tu ka-li-mat yang je-las du-lu",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T05:44:53.917373"
     }
   ],
-  "last_updated": "2026-12-19T19:59:38.655675"
+  "last_updated": "2026-12-20T05:44:53.917375"
 }
