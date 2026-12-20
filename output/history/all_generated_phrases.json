@@ -28230,7 +28230,28 @@
       "transliteration": "Fo-kus sa-tu ka-li-mat yang je-las du-lu",
       "category": "Confidence",
       "generated_at": "2026-12-20T05:44:53.917373"
+    },
+    {
+      "english": "Satu dulu, ya, pelan saja.",
+      "indonesian": "Satu dulu, ya, pelan saja.",
+      "transliteration": "Sa-tu du-lu, ya, pe-lan sa-ja.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T14:55:27.731423"
+    },
+    {
+      "english": "Dua, tarik napas, santai.",
+      "indonesian": "Dua, tarik napas, santai.",
+      "transliteration": "Du-a, ta-rik na-pas, san-tai.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T14:55:27.731435"
+    },
+    {
+      "english": "Tiga, ayo mulai sekarang.",
+      "indonesian": "Tiga, ayo mulai sekarang.",
+      "transliteration": "Ti-ga, a-yo mu-lai se-ka-rang.",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T14:55:27.731437"
     }
   ],
-  "last_updated": "2026-12-20T05:44:53.917375"
+  "last_updated": "2026-12-20T14:55:27.731438"
 }
