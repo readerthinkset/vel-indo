@@ -28272,7 +28272,28 @@
       "transliteration": "To-long pe-lan-pe-lan ya",
       "category": "Basic Phrases",
       "generated_at": "2026-12-20T20:22:35.267367"
+    },
+    {
+      "english": "Let’s learn step by step today.",
+      "indonesian": "Yuk belajar pelan-pelan hari ini.",
+      "transliteration": "Yuk belajar pelan-pelan hari ini.",
+      "category": "Education",
+      "generated_at": "2026-12-21T06:29:58.693856"
+    },
+    {
+      "english": "Please say it again, a bit slower.",
+      "indonesian": "Tolong ulangi lagi, pelan sedikit.",
+      "transliteration": "Tolong ulangi lagi, pelan sedikit.",
+      "category": "Education",
+      "generated_at": "2026-12-21T06:29:58.693871"
+    },
+    {
+      "english": "Try listening, then repeat after me.",
+      "indonesian": "Coba dengar dulu, terus tirukan.",
+      "transliteration": "Coba dengar dulu, terus tirukan.",
+      "category": "Education",
+      "generated_at": "2026-12-21T06:29:58.693872"
     }
   ],
-  "last_updated": "2026-12-20T20:22:35.267368"
+  "last_updated": "2026-12-21T06:29:58.693874"
 }
