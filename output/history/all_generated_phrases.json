@@ -28440,7 +28440,28 @@
       "transliteration": "Rasakan tanganmu apa adanya.",
       "category": "Mindfulness",
       "generated_at": "2026-12-23T16:03:47.710786"
+    },
+    {
+      "english": "I feel so happy right now.",
+      "indonesian": "Aku lagi merasa bahagia banget sekarang.",
+      "transliteration": "Aku lagi merasa bahagia banget sekarang.",
+      "category": "Feelings",
+      "generated_at": "2026-12-23T21:41:05.647247"
+    },
+    {
+      "english": "I’m feeling nervous, tapi tetap tenang.",
+      "indonesian": "Aku lagi gugup, tapi tetep tenang.",
+      "transliteration": "Aku lagi gugup, tapi tetep tenang.",
+      "category": "Feelings",
+      "generated_at": "2026-12-23T21:41:05.647262"
+    },
+    {
+      "english": "I feel excited, ada yang seru nih.",
+      "indonesian": "Aku lagi semangat, ada yang seru nih.",
+      "transliteration": "Aku lagi semangat, ada yang seru nih.",
+      "category": "Feelings",
+      "generated_at": "2026-12-23T21:41:05.647263"
     }
   ],
-  "last_updated": "2026-12-23T16:03:47.710787"
+  "last_updated": "2026-12-23T21:41:05.647265"
 }
