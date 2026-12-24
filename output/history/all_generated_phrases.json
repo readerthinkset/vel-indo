@@ -28482,7 +28482,28 @@
       "transliteration": "Ka-kak ku-juk ba-ban-g ka-lau ki-ta ke-luar.",
       "category": "Family Terms",
       "generated_at": "2026-12-24T06:50:06.856597"
+    },
+    {
+      "english": "Thanks a lot, aku benar-benar terbantu.",
+      "indonesian": "Makasi banget, aku bener-bener terbantu.",
+      "transliteration": "Ma-kasì ba-nget, aku be-ner-be-ner ter-ban-tu",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:59:16.423507"
+    },
+    {
+      "english": "Terima kasih, kamu bikin lega.",
+      "indonesian": "Terima kasih, kamu bikin aku lega.",
+      "transliteration": "Te-ri-ma ka-sih, ka-mu bi-nin a-ku le-ga",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:59:16.423522"
+    },
+    {
+      "english": "I really appreciate your help today.",
+      "indonesian": "Makasih ya, bantuanmu hari ini berarti banget.",
+      "transliteration": "Ma-ka-sih ya, ban-tuan-mu ha-rii-ni ber-ar-ti ba-nget",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:59:16.423524"
     }
   ],
-  "last_updated": "2026-12-24T06:50:06.856599"
+  "last_updated": "2026-12-24T15:59:16.423526"
 }
