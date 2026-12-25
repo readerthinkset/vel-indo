@@ -28524,7 +28524,28 @@
       "transliteration": "Ka- lu lu- pa ka- ta, senyum sa- ja",
       "category": "Perseverance",
       "generated_at": "2026-12-24T21:41:56.065026"
+    },
+    {
+      "english": "The sun is out, finally.",
+      "indonesian": "Matahari keluar, akhirnya.",
+      "transliteration": "Matahari k eluar, akhirnya.",
+      "category": "Weather",
+      "generated_at": "2026-12-25T07:06:32.021314"
+    },
+    {
+      "english": "Clouds are rolling in from the west.",
+      "indonesian": "Awan bergulung dari barat.",
+      "transliteration": "Awan bergulung dari barat.",
+      "category": "Weather",
+      "generated_at": "2026-12-25T07:06:32.021330"
+    },
+    {
+      "english": "I can smell rain in the air.",
+      "indonesian": "Aku bisa mencium bau hujan.",
+      "transliteration": "Aku bisa mencium bau hujan.",
+      "category": "Weather",
+      "generated_at": "2026-12-25T07:06:32.021331"
     }
   ],
-  "last_updated": "2026-12-24T21:41:56.065028"
+  "last_updated": "2026-12-25T07:06:32.021333"
 }
