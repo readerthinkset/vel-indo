@@ -28545,7 +28545,28 @@
       "transliteration": "Aku bisa mencium bau hujan.",
       "category": "Weather",
       "generated_at": "2026-12-25T07:06:32.021331"
+    },
+    {
+      "english": "Relax, don’t force it right now.",
+      "indonesian": "Tenang, jangan dipaksa sekarang.",
+      "transliteration": "Te-nang, jan-dipak-sa se-ka-rang",
+      "category": "Patience",
+      "generated_at": "2026-12-25T16:02:35.054673"
+    },
+    {
+      "english": "Beresnya pelan-pelan, yang penting konsisten.",
+      "indonesian": "Beresnya pelan-pelan, yang penting konsisten.",
+      "transliteration": "Be-res-nya pe-lan-pe-lan, yang pen-ting kon-si-sten",
+      "category": "Patience",
+      "generated_at": "2026-12-25T16:02:35.054685"
+    },
+    {
+      "english": "Kalau belum bisa, ya santai dulu.",
+      "indonesian": "Kalau belum bisa, ya santai dulu.",
+      "transliteration": "Ka-lau be-lum bi-sa, ya san-tai du-lu",
+      "category": "Patience",
+      "generated_at": "2026-12-25T16:02:35.054686"
     }
   ],
-  "last_updated": "2026-12-25T07:06:32.021333"
+  "last_updated": "2026-12-25T16:02:35.054688"
 }
