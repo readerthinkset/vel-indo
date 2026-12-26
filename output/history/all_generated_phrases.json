@@ -28587,7 +28587,28 @@
       "transliteration": "Aku rapihin tempat tidur sebentar.",
       "category": "Daily Routine",
       "generated_at": "2026-12-25T21:42:49.637123"
+    },
+    {
+      "english": "Set aside money before you spend",
+      "indonesian": "Sisihin uang dulu sebelum belanja",
+      "transliteration": "SI-sih-in uang DU-lu se-be-lum be-lan-ja",
+      "category": "Finance",
+      "generated_at": "2026-12-26T06:48:35.222598"
+    },
+    {
+      "english": "Make a habit of paying bills on time",
+      "indonesian": "Bikin kebiasaan bayar tagihan tepat waktu",
+      "transliteration": "BI-kin ke-bi-a-san BAY-ar TA-gi-han TE-pat WAK-tu",
+      "category": "Finance",
+      "generated_at": "2026-12-26T06:48:35.222612"
+    },
+    {
+      "english": "Check your spending, so it stays on track",
+      "indonesian": "Cek pengeluaran, biar nggak ngaco",
+      "transliteration": "CHEK peng-a-lu-ar-an, bi-ar nggak NGA-co",
+      "category": "Finance",
+      "generated_at": "2026-12-26T06:48:35.222613"
     }
   ],
-  "last_updated": "2026-12-25T21:42:49.637125"
+  "last_updated": "2026-12-26T06:48:35.222614"
 }
