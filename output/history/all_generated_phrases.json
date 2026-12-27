@@ -28692,7 +28692,28 @@
       "transliteration": "Aku nggak bisa berhenti bersenandung.",
       "category": "Music",
       "generated_at": "2026-12-27T15:45:32.993900"
+    },
+    {
+      "english": "I want to buy this, please.",
+      "indonesian": "Saya mau beli ini, ya.",
+      "transliteration": "Saya mau beli ini, ya.",
+      "category": "Purpose",
+      "generated_at": "2026-12-27T21:09:21.954723"
+    },
+    {
+      "english": "Is there a cheaper option?",
+      "indonesian": "Ada yang lebih murah, nggak?",
+      "transliteration": "Ada yang lebih murah, nggak?",
+      "category": "Purpose",
+      "generated_at": "2026-12-27T21:09:21.954740"
+    },
+    {
+      "english": "What time does it open?",
+      "indonesian": "Jam berapa buka?",
+      "transliteration": "Jam berapa buka?",
+      "category": "Purpose",
+      "generated_at": "2026-12-27T21:09:21.954742"
     }
   ],
-  "last_updated": "2026-12-27T15:45:32.993901"
+  "last_updated": "2026-12-27T21:09:21.954744"
 }
