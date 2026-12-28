@@ -28713,7 +28713,28 @@
       "transliteration": "Jam berapa buka?",
       "category": "Purpose",
       "generated_at": "2026-12-27T21:09:21.954742"
+    },
+    {
+      "english": "Hi, how are you today?",
+      "indonesian": "Hai, apa kabarmu hari ini?",
+      "transliteration": "Hai, apa kabarmu hari ini?",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T07:31:34.371999"
+    },
+    {
+      "english": "Hello! Nice to meet you.",
+      "indonesian": "Halo! Senang bertemu kamu.",
+      "transliteration": "Halo! Senang bertemu kamu.",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T07:31:34.372016"
+    },
+    {
+      "english": "Good evening, how’s it going?",
+      "indonesian": "Selamat malam, gimana kabarmu?",
+      "transliteration": "Selamat malam, gimana kabarmu?",
+      "category": "Greetings",
+      "generated_at": "2026-12-28T07:31:34.372018"
     }
   ],
-  "last_updated": "2026-12-27T21:09:21.954744"
+  "last_updated": "2026-12-28T07:31:34.372020"
 }
