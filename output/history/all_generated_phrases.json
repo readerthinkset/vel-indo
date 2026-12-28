@@ -28734,7 +28734,28 @@
       "transliteration": "Selamat malam, gimana kabarmu?",
       "category": "Greetings",
       "generated_at": "2026-12-28T07:31:34.372018"
+    },
+    {
+      "english": "Take a deep breath, then start.",
+      "indonesian": "Tarik napas dulu, lalu mulai.",
+      "transliteration": "Tarik napas dulu, lalu mulai.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T19:30:08.544255"
+    },
+    {
+      "english": "You’ve got this, keep going.",
+      "indonesian": "Kamu pasti bisa, terus jalan.",
+      "transliteration": "Kamu pasti bisa, terus jalan.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T19:30:08.544268"
+    },
+    {
+      "english": "Face it, don’t run away.",
+      "indonesian": "Hadapi, jangan kabur.",
+      "transliteration": "Hadapi, jangan kabur.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T19:30:08.544270"
     }
   ],
-  "last_updated": "2026-12-28T07:31:34.372020"
+  "last_updated": "2026-12-28T19:30:08.544273"
 }
