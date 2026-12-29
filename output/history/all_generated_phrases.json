@@ -28776,7 +28776,28 @@
       "transliteration": "Ja-ngan ke-ba-nyak-an mi-kir, co-ba du-lu, be-res.",
       "category": "Creativity",
       "generated_at": "2026-12-29T00:49:57.527082"
+    },
+    {
+      "english": "You’ve got this, coba lagi.",
+      "indonesian": "Kamu pasti bisa, coba lagi.",
+      "transliteration": "Ku mu pas ti bi sa, cho ba la gi",
+      "category": "Success",
+      "generated_at": "2026-12-29T07:45:36.385596"
+    },
+    {
+      "english": "Nice try, itu langkah bagus.",
+      "indonesian": "Percobaan bagus, itu langkah bagus.",
+      "transliteration": "Per co ba an ba gus, i tu la ngkah ba gus",
+      "category": "Success",
+      "generated_at": "2026-12-29T07:45:36.385610"
+    },
+    {
+      "english": "Boleh salah, yang penting lanjut.",
+      "indonesian": "Boleh salah, yang penting lanjut.",
+      "transliteration": "Bo leh sa lah, yang pen ting lan jut",
+      "category": "Success",
+      "generated_at": "2026-12-29T07:45:36.385612"
     }
   ],
-  "last_updated": "2026-12-29T00:49:57.527084"
+  "last_updated": "2026-12-29T07:45:36.385613"
 }
