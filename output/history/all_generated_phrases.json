@@ -28986,7 +28986,28 @@
       "transliteration": "Tan-ya ba-ik-ba-ik, na-nti a-ku ban-tu.",
       "category": "Growth",
       "generated_at": "2027-01-01T07:43:54.212823"
+    },
+    {
+      "english": "I feel a little emotional today.",
+      "indonesian": "Aku lagi sedikit terharu hari ini.",
+      "transliteration": "Aku lagi sedikit terharu hari ini.",
+      "category": "Feelings",
+      "generated_at": "2027-01-01T16:58:18.081906"
+    },
+    {
+      "english": "Right now, I feel uneasy.",
+      "indonesian": "Sekarang aku lagi ngerasa nggak nyaman.",
+      "transliteration": "Sekarang aku lagi ngerasa nggak nyaman.",
+      "category": "Feelings",
+      "generated_at": "2027-01-01T16:58:18.081919"
+    },
+    {
+      "english": "I feel awkward in this situation.",
+      "indonesian": "Aku jadi canggung di situasinya.",
+      "transliteration": "Aku jadi canggung di situasinya.",
+      "category": "Feelings",
+      "generated_at": "2027-01-01T16:58:18.081921"
     }
   ],
-  "last_updated": "2027-01-01T07:43:54.212825"
+  "last_updated": "2027-01-01T16:58:18.081923"
 }
