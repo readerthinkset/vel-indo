@@ -29049,7 +29049,28 @@
       "transliteration": "Udara berkabut bikin semuanya terasa segar.",
       "category": "Nature",
       "generated_at": "2027-01-02T07:17:19.504477"
+    },
+    {
+      "english": "The monkey swings from branch to branch.",
+      "indonesian": "Monyet melompat dari dahan ke dahan.",
+      "transliteration": "MoNYet meloPAT dari DAHAN ke DAHAN.",
+      "category": "Animals",
+      "generated_at": "2027-01-02T15:54:39.099104"
+    },
+    {
+      "english": "A tiger stalks quietly through tall grass.",
+      "indonesian": "Harimau mengendap pelan di rumput tinggi.",
+      "transliteration": "HaRIMau mengENdap pelan di RUMput TINGgi.",
+      "category": "Animals",
+      "generated_at": "2027-01-02T15:54:39.099120"
+    },
+    {
+      "english": "A bear steps carefully near the stream.",
+      "indonesian": "Beruang berjalan hati-hati dekat sungai.",
+      "transliteration": "BEruang berJAlaN haTI-haTI deKAT SUNgai.",
+      "category": "Animals",
+      "generated_at": "2027-01-02T15:54:39.099122"
     }
   ],
-  "last_updated": "2027-01-02T07:17:19.504479"
+  "last_updated": "2027-01-02T15:54:39.099123"
 }
